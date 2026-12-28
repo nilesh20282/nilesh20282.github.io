@@ -2,7 +2,10 @@
 // image: put the file in the images folder, e.g. "images/shop.jpg"
 // link: live website or GitHub address. Leave "" if you don't have one.
 const projects = [
-  { name: "Project name", about: "What it does and who it is for.", tech: "HTML, CSS, JavaScript", image: "", link: "" },
+  { name: "Smart Dustbin (IoT)", about: "An automatic dustbin: an ultrasonic sensor detects nearby objects and a servo motor opens and closes the lid.", tech: "ESP32, ultrasonic sensor, servo motor", image: "", link: "" },
+  { name: "Hospital Management System", about: "Manages hospital-related information and provides search.", tech: "Academic project", image: "", link: "" },
+  { name: "Java Programming Projects", about: "Practice with lambda expressions, generics, the List and Set interfaces and object-oriented programming.", tech: "Java", image: "", link: "" },
+  { name: "Portfolio Website", about: "My personal portfolio, created and published with GitHub Pages.", tech: "HTML, CSS, JavaScript, GitHub Pages", image: "", link: "" },
 ];
 
 const box = document.getElementById("projects");

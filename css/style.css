@@ -1,0 +1,52 @@
+:root{color-scheme:light;--bg:#f3f6fb;--ink:#14213d;--soft:#4a5672;--accent:#2745d6;--on:#fff;--sun:#ffc83d;--line:#cfd8ea}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1730;--ink:#eef2ff;--soft:#b4bedb;--accent:#8fa2ff;--on:#0f1730;--line:#2c3960}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header,main,footer{max-width:1040px;margin:auto;padding:20px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+a{color:var(--accent)}
+.brand,h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
+.brand{font-size:1.35rem;font-weight:800;text-decoration:none;color:var(--ink)}
+nav{display:flex;gap:24px}
+nav a{color:var(--ink);text-decoration:none;padding:4px 0;border-bottom:3px solid transparent}
+nav a:hover,nav a.active{border-color:var(--sun)}
+#menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:6px 14px;font:inherit}
+section{padding:48px 0}
+h1{font-size:clamp(2.2rem,6vw,4rem);font-weight:800;margin-bottom:20px}
+h2{font-size:1.8rem;margin-bottom:12px}
+p{color:var(--soft);max-width:60ch}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+.btn{display:inline-block;margin-top:24px;background:var(--accent);color:var(--on);padding:12px 26px;border-radius:6px;text-decoration:none;font-weight:600}
+.photo{position:relative;aspect-ratio:4/5;background:var(--sun);border-radius:200px 200px 12px 12px;overflow:hidden;display:grid;place-items:center}
+.photo span{font:800 5rem 'Bricolage Grotesque',sans-serif;color:#14213d}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.list article{display:grid;grid-template-columns:1fr 2fr;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
+footer{color:var(--soft);border-top:1px solid var(--line)}
+@media(max-width:700px){
+.hero,.list article{grid-template-columns:1fr}
+.photo{max-width:300px;width:100%}
+#menu{display:block}
+nav{display:none;width:100%;flex-direction:column;gap:8px}
+nav.open{display:flex}
+}
+.photo img{object-position:top}
+.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;margin-top:28px}
+.projects article{border:1px solid var(--line);border-radius:8px;padding:20px}
+.projects img{width:100%;aspect-ratio:16/10;object-fit:cover;margin-bottom:12px}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.photo,.list article,.projects article{transition:transform .2s ease-out}
+.photo{box-shadow:0 30px 50px -20px rgba(20,33,61,.45)}
+.rise{opacity:0;transform:perspective(900px) translateY(50px) rotateX(12deg);transition:opacity .7s,transform .7s}
+.rise.show{opacity:1;transform:none}
+
+/* Dark tech background. Delete this block to go back to the earlier look. */
+:root{color-scheme:dark;--bg:#0b1026;--ink:#eef2ff;--soft:#b9c3e6;--accent:#7fd8ff;--on:#0b1026;--line:#2c3968}
+html{background:var(--bg)}
+body{background:transparent;min-height:100vh}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;
+background:
+radial-gradient(circle at 15% 15%,rgba(72,92,255,.35),transparent 45%),
+radial-gradient(circle at 85% 80%,rgba(0,200,190,.22),transparent 45%),
+linear-gradient(rgba(127,216,255,.07) 1px,transparent 1px) 0 0/44px 44px,
+linear-gradient(90deg,rgba(127,216,255,.07) 1px,transparent 1px) 0 0/44px 44px}
+.certs img{object-fit:contain;background:#fff}
